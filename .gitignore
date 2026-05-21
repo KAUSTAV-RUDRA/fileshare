@@ -1,0 +1,4 @@
+# Root Git Ignore
+.idea/
+.vscode/
+*.log
